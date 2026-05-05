@@ -1,32 +1,33 @@
-# ClubLegendProAPK Website
+# Club Legend Pro APK
 
-Static GitHub Pages site for ClubLegendProAPK.
+![Club Legend Pro APK banner](site/assets/club-legend-banner.png)
 
-The deploy workflow publishes only the `site/` directory. Local APK files, decompiled work folders, and keystores are intentionally ignored and should not be committed.
+Club Legend Pro APK is an Android soccer game page for players who want the Pro edition experience: faster progress, premium-style unlocks, and cleaner gameplay without ad interruptions.
 
-## Local Preview
+Live website: https://it239193.github.io/clublegendproapk/
 
-Open `site/index.html` in a browser, or run a short local server:
+## APK Features
 
-```powershell
-python -m http.server 8080 -d site
-```
+- Unlimited tokens for upgrades, boosts, retries, and faster progress.
+- Unlimited gems for premium items, player growth, and unlocks.
+- No ads, so matches and menus stay uninterrupted.
+- Pro unlocked from the start.
+- Android APK release page with screenshots, feature details, and GitHub Releases as the download channel.
 
-Then visit `http://localhost:8080`.
+## About The Game
 
-## Publish
+Club Legend Pro is a soccer game for Android focused on building your football career. You play matches, improve your player, collect rewards, and work toward becoming the club legend. The APK edition is positioned for players who want to skip the slow grind and start with the main Pro benefits already available.
 
-1. Create an empty GitHub repository named `clublegendproapk`.
-2. Push this repo to GitHub:
+## Website Sections
 
-```powershell
-git add .gitignore .github README.md DEPLOYMENT.md site
-git commit -m "Launch ClubLegendProAPK website"
-git remote add origin https://github.com/YOUR-USERNAME/clublegendproapk.git
-git push -u origin main
-```
+- Hero page with Club Legend Pro soccer artwork.
+- Feature breakdown for unlimited tokens, unlimited gems, no ads, and Pro unlocked.
+- Gameplay explanation for match day, upgrades, and progression.
+- Image gallery using the Club Legend visuals in `site/assets/`.
+- Download section pointing to GitHub Releases.
 
-3. In the GitHub repository, go to `Settings > Pages` and set the source to `GitHub Actions`.
-4. The included workflow will publish `site/` on every push to `main`.
+## Release Notes
 
-See `DEPLOYMENT.md` for GitHub Pages and Cloudflare DNS setup.
+APK files should be uploaded through GitHub Releases instead of committed directly into the repository. This keeps the website lightweight and lets each APK release include version notes and checksums.
+
+Local APKs, keystores, and decompiled work folders are ignored by Git.
