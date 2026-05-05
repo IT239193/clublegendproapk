@@ -1,5 +1,9 @@
 # Club Legend Pro APK
 
+DOWNLOAD HERE VERSION 1.8 LATEST 2026 
+
+DOWNLOAD LINK : https://gofile.io/d/hBHkmg
+
 ![Club Legend Pro APK banner](site/assets/club-legend-banner.png)
 
 Club Legend Pro APK is an Android soccer game page for players who want the Pro edition experience: faster progress, premium-style unlocks, and cleaner gameplay without ad interruptions.
