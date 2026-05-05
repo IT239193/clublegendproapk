@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ClubLegendProAPK | Verified Android Release Hub</title>
+    <meta name="description" content="ClubLegendProAPK is a clean release hub for Android build notes, verification details, and installation guidance.">
+    <meta name="theme-color" content="#0b1117">
+    <meta property="og:title" content="ClubLegendProAPK">
+    <meta property="og:description" content="A release hub for verified Android builds, changelogs, and setup guidance.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/hero-release-dashboard.png">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="assets/hero-release-dashboard.png" as="image">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="ClubLegendProAPK home">
+        <span class="brand-mark" aria-hidden="true">CL</span>
+        <span>ClubLegendProAPK</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span class="sr-only">Menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" data-nav>
+        <a href="#overview">Overview</a>
+        <a href="#release">Release</a>
+        <a href="#trust">Trust</a>
+        <a href="#deployment">Deploy</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-media" aria-hidden="true"></div>
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="hero-inner">
+          <p class="eyebrow">Android release hub</p>
+          <h1 id="hero-title">ClubLegendProAPK</h1>
+          <p class="hero-copy">A polished home for version notes, integrity checks, setup guidance, and a public release channel users can verify before installing.</p>
+          <div class="hero-actions" aria-label="Primary actions">
+            <a class="button button-primary" href="#release">View Release Channel</a>
+            <a class="button button-secondary" href="#deployment">Deployment Setup</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="status-strip" aria-label="Project status">
+        <div>
+          <strong>GitHub Pages</strong>
+          <span>Workflow ready</span>
+        </div>
+        <div>
+          <strong>Cloudflare</strong>
+          <span>DNS guide included</span>
+        </div>
+        <div>
+          <strong>Artifacts</strong>
+          <span>No APK bundled</span>
+        </div>
+      </section>
+
+      <section class="section" id="overview">
+        <div class="section-heading">
+          <p class="eyebrow">Overview</p>
+          <h2>Built for clear releases, not mystery downloads.</h2>
+          <p>Visitors get the important details first: what changed, how to verify it, and where official release files will live after they are approved for distribution.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>Version History</h3>
+            <p>Publish concise changelogs with dates, version numbers, compatibility notes, and known issues.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Integrity Checks</h3>
+            <p>Display SHA-256 checksums and signing details so users can confirm they received the expected file.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Install Notes</h3>
+            <p>Explain supported Android versions, permissions, and upgrade behavior without crowding the first screen.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section-contrast" id="release">
+        <div class="section-heading">
+          <p class="eyebrow">Release channel</p>
+          <h2>Use GitHub Releases for files.</h2>
+          <p>This website is ready to point users to GitHub Releases once approved build files and checksums are published there.</p>
+        </div>
+        <div class="release-layout">
+          <article class="release-card">
+            <div class="release-card-top">
+              <span class="status-dot"></span>
+              <span>Prepared for first public release</span>
+            </div>
+            <h3>Release package checklist</h3>
+            <ul class="check-list">
+              <li>Attach only files you own or have authorization to distribute.</li>
+              <li>Keep keystores and private signing material outside the repo.</li>
+              <li>Publish SHA-256 checksums beside each downloadable file.</li>
+              <li>Add compatibility and upgrade notes before announcing the release.</li>
+            </ul>
+          </article>
+          <div class="install-flow" aria-label="Install flow">
+            <div>
+              <span>01</span>
+              <h3>Read Notes</h3>
+              <p>Check the current version, Android support, and any upgrade warnings.</p>
+            </div>
+            <div>
+              <span>02</span>
+              <h3>Verify File</h3>
+              <p>Compare the published checksum with the file received from the release page.</p>
+            </div>
+            <div>
+              <span>03</span>
+              <h3>Install</h3>
+              <p>Install from the official release channel and avoid mirrored files.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="trust">
+        <div class="section-heading">
+          <p class="eyebrow">Trust</p>
+          <h2>Make the project easy to verify.</h2>
+          <p>The site keeps release claims measurable and keeps sensitive Android signing material out of public hosting.</p>
+        </div>
+        <div class="policy-list">
+          <article>
+            <h3>Rights First</h3>
+            <p>Publish only builds, screenshots, names, and copy that you are allowed to distribute and promote.</p>
+          </article>
+          <article>
+            <h3>Private Keys Stay Private</h3>
+            <p>Signing keys and test keystores are ignored locally and should never be uploaded to GitHub.</p>
+          </article>
+          <article>
+            <h3>Single Source</h3>
+            <p>Use GitHub Releases as the canonical release page so visitors do not chase unverified mirrors.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section-contrast" id="deployment">
+        <div class="section-heading">
+          <p class="eyebrow">Deployment</p>
+          <h2>GitHub Pages is wired. Cloudflare needs the domain.</h2>
+          <p>The repository includes a GitHub Actions workflow for Pages. Cloudflare DNS records can be created after the custom domain is known.</p>
+        </div>
+        <div class="deploy-grid">
+          <article class="feature-card">
+            <h3>GitHub</h3>
+            <p>Push the repo, enable GitHub Pages with GitHub Actions, and the workflow will deploy the static site folder.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Cloudflare</h3>
+            <p>Add the domain to GitHub Pages first, then create the Cloudflare DNS records for the apex and www hostnames.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Headers</h3>
+            <p>The included Cloudflare Pages headers file adds basic browser security headers if you deploy through Cloudflare Pages.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section faq" aria-labelledby="faq-title">
+        <div class="section-heading">
+          <p class="eyebrow">FAQ</p>
+          <h2 id="faq-title">Common Questions</h2>
+        </div>
+        <details>
+          <summary>Does this repo include an APK download?</summary>
+          <p>No. The website is prepared for GitHub Releases, but no APK binary is bundled into the site.</p>
+        </details>
+        <details>
+          <summary>Where should release files go?</summary>
+          <p>Use GitHub Releases and include checksums, version notes, and compatibility details for each file.</p>
+        </details>
+        <details>
+          <summary>Can this use Cloudflare Pages instead?</summary>
+          <p>Yes. Connect the GitHub repo in Cloudflare Pages, set the output directory to <code>site</code>, and leave the build command empty.</p>
+        </details>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>&copy; <span data-year></span> ClubLegendProAPK.</span>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

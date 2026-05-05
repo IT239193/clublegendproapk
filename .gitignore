@@ -1,0 +1,16 @@
+.cursor/
+work/
+
+# Local Android artifacts and signing material
+*.apk
+*.apks
+*.aab
+*.idsig
+*.keystore
+*.jks
+apk_paths.txt
+
+# OS/editor noise
+Thumbs.db
+.DS_Store
+*.log
