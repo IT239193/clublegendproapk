@@ -1,8 +1,8 @@
 # Club Legend Pro APK
 
-DOWNLOAD HERE VERSION 1.8 LATEST 2026 
+DOWNLOAD HERE VERSION 1.90.1 LATEST 2026 
 
-DOWNLOAD LINK : https://gofile.io/d/hBHkmg
+DOWNLOAD LINK : [https://gofile.io/d/hBHkmg](https://gofile.io/d/AjTimF)
 
 ![Club Legend Pro APK banner](site/assets/club-legend-banner.png)
 
